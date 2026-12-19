@@ -2,8 +2,7 @@ Remibooth is a handheld digital photobooth that I designed and built from scratc
 
 I wanted to challenge myself by building a functional product from an initial idea, exploring both software and hardware development outside of my university studies.
 
-Here is a video on the building process :)
-https://youtube.com/shorts/IjVjMQAh008?is=HSfx_0B9xZACFrRn
+[Watch the Remibooth demonstration] | (https://youtube.com/shorts/6qayAgY0v_4)
 
 Features include:
 
