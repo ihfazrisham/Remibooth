@@ -5,7 +5,7 @@ I wanted to challenge myself by building a functional product from an initial id
 Here is a video on the building process :)
 https://youtube.com/shorts/IjVjMQAh008?is=HSfx_0B9xZACFrRn
 
-##Features include:
+#Features include:
 
 - Automated photo capture and countdown
 - Custom image-processing filters
@@ -34,7 +34,7 @@ Using Fusion 360 and 3D printing, I went through 15 enclosure prototypes, refini
 until I achieved a functional final product.
 the main technical challenges i had faced includes camera connectivity, autofocus configuration, GPIO input handling and remote development through SSH and USB networking.
 
-##Future Improvements:
+#Future Improvements:
 - Upgrade hardware components to improve image quality, display performance and overall build quality.
 - Optimise image processing and software execution to reduce loading times and improve responsiveness.
 - Integrate a printing solution to allow users to produce the physical photobooth strips directly from the device.
