@@ -1,0 +1,16 @@
+[Unit]
+Description=Remibooth Camera
+After=multi-user.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/remzz/remibooth
+ExecStart=/usr/bin/python3 /home/remzz/remibooth/main_pi.py
+ExecStopPost=/usr/bin/python3 /home/remzz/remibooth/clear_screen.py
+Restart=on-failure
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
